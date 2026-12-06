@@ -1,8 +1,8 @@
 # Juno PM by Sanjay Sinha
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> _(one-line pitch: what Juno does, for whom, in one sentence)_ Juno helps Product Managers turn customer feedback into concise, evidence-grounded weekly summaries for executive review
 
-_Your name · cohort · date_
+_Sanjay Sinha · cohort · 6/12/2026_
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
