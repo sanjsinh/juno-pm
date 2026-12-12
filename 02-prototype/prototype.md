@@ -11,7 +11,7 @@ _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+It proves the basic review flow: a PM enters customer comments, Juno drafts a weekly summary with positive and negative themes, counts, a key takeaway, and follow-up questions, then the PM reviews and copies the draft.
 
 _____
 
