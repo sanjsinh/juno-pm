@@ -4,7 +4,8 @@
 
 ## Prototype link
 
-_The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
+
+<img width="1237" height="700" alt="Screenshot 2026-12-12 at 4 34 07 PM" src="https://github.com/user-attachments/assets/88dcdd4e-f173-472b-ba8c-0a1dfa366536" />
 
 _____
 
